@@ -1,2 +1,7 @@
-# lancex-connector-downloads
-LANCEX 连接器下载
+# LANCEX 连接器下载
+
+本仓库仅提供 LANCEX 连接器安装包与说明，不包含源码与密钥。
+
+请在 Releases 中下载最新版本。
+
+安装包未签名：安装时如出现 Windows 提示，请点“更多信息”，再点“仍要运行”。
